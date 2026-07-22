@@ -1,0 +1,13 @@
+New Payment-Gate-way Vendor Expects Object in specific type.
+
+We have Old-Gate-Way Object.
+
+So,
+
+Create Adaptor class that has two features,
+
+	-	Takes Old Interface (Xpay) via constructor
+	-	Returns New Interface (PayD)
+	
+These two interfaces have a different set of methods. But the sole purpose of these interfaces is very much
+similar, i.e. to provide the customer and credit card info to their specific vendors.
