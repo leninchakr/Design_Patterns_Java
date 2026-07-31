@@ -1,33 +1,38 @@
-package com.dp.creational.creational.singleton.impl;
+package com.dp.creational.creational.singleton.eager_init.impl;
 
 /*
+ * Type : Eager Initialization Singleton
+ * 
  * Core Implementation idea : 
  * 
  * 	-	Make Constructor Private
  * 	-	Create only one object
  * 	-	Create a custom-method to return that single object
  *  -	Variables should not be static
+ *  
+ *  Disadvantage:
+ *   - Object created even if never used
  */
-public class Single_Object_Class {
+public class Singleton_Eager_Init {
 
 	/**
 	 * (1) Private Constructor Prevents external object creation
 	 */
-	private Single_Object_Class() {
+	private Singleton_Eager_Init() {
 
 	}
 
 	/**
 	 * (2) Create One Instance and always return that instance
 	 */
-	private static final Single_Object_Class INSTANCE = new Single_Object_Class();
+	private static final Singleton_Eager_Init INSTANCE = new Singleton_Eager_Init();
 
 	/**
 	 * (3) - Custom method for return FINAL-Intance
 	 * 
 	 * @return Object
 	 */
-	public static Single_Object_Class getInstance() {
+	public static Singleton_Eager_Init getInstance() {
 
 		return INSTANCE;
 	}
