@@ -1,4 +1,4 @@
-package com.dp.creational.adaptor;
+package com.dp.creational.structural.adaptor;
 
 /**
  * API Interface provided by Old-Payment-Gateway Vendor

@@ -1,4 +1,4 @@
-package com.dp.creational.adaptor;
+package com.dp.creational.structural.adaptor;
 
 public interface PayD {
 
