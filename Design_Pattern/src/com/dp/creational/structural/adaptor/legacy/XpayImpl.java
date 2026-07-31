@@ -1,7 +1,7 @@
-package com.dp.creational.structural.adaptor;
+package com.dp.creational.structural.adaptor.legacy;
 
 /**
- * Current System Implement
+ * Current System Implement for Old-Interface
  */
 public class XpayImpl implements Xpay {
 

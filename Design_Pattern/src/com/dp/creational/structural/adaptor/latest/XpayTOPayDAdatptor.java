@@ -1,4 +1,6 @@
-package com.dp.creational.structural.adaptor;
+package com.dp.creational.structural.adaptor.latest;
+
+import com.dp.creational.structural.adaptor.legacy.Xpay;
 
 public class XpayTOPayDAdatptor implements PayD {
 

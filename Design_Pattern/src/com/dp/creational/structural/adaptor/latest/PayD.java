@@ -1,5 +1,8 @@
-package com.dp.creational.structural.adaptor;
+package com.dp.creational.structural.adaptor.latest;
 
+/**
+ * New Interface provided by Vendor
+ */
 public interface PayD {
 
 	public String getCustCardNo();
