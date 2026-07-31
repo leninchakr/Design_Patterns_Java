@@ -1,6 +1,6 @@
 package com.dp.creational.structural.adaptor;
 
-public class RunAdapterExample {
+public class Main_Program {
 
 	public static void main(String[] args) {
 
